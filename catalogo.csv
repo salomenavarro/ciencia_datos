@@ -1,0 +1,13 @@
+id_item,nombre_item,categoria,valor_referencia,costo_referencia
+I01,Mensual 1,Mensual,28000,11200.0
+I02,Mensual 2,Mensual,56000,25200.0
+I03,Mensual 3,Mensual,84000,42000.0
+I04,Trimestral 1,Trimestral,112000,61600.0
+I05,Trimestral 2,Trimestral,28000,16800.0
+I06,Trimestral 3,Trimestral,56000,22400.0
+I07,Sesiones 1,Sesiones,84000,37800.0
+I08,Sesiones 2,Sesiones,112000,56000.0
+I09,Sesiones 3,Sesiones,28000,15400.0
+I10,Corporativo 1,Corporativo,56000,33600.0
+I11,Corporativo 2,Corporativo,84000,33600.0
+I12,Corporativo 3,Corporativo,112000,50400.0

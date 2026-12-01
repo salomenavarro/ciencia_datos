@@ -1,0 +1,47 @@
+{
+  "aprendiz": "SALOME NAVARRO PINEDA",
+  "caso": "PR-11 Gimnasio En Movimiento",
+  "trazabilidad": {
+    "Filas iniciales concatenadas": 231,
+    "Duplicados eliminados por id_evento": 7,
+    "Filas tras deduplicar": 224,
+    "Imputaciones valor_unitario (NaN -> referencia)": 6,
+    "Filas únicas rechazadas por calidad": 11,
+    "Filas válidas después de limpieza (3 estados)": 213
+  },
+  "respuestas_verificacion": {
+    "1_duplicados_eliminados_id_evento": 7,
+    "2_filas_unicas_rechazadas_calidad": 11,
+    "3_filas_validas_despues_limpieza": 213,
+    "4_operaciones_validas_pagado": 159,
+    "5_filtro_centro_cantidad_ge_4": 32,
+    "6_importe_total_conjunto_analitico": "71710800.00",
+    "7_promedio_tiempo_procesamiento": 34.55,
+    "8_operaciones_criticas_tiempo_gt_30": 87,
+    "9_categoria_mayor_importe": "Sesiones",
+    "10_mes_mayor_importe": "2026-08"
+  },
+  "comparacion_estados": [
+    {
+      "estado_norm": "anulado",
+      "filas": 34,
+      "importe_bruto_cop": 13288800.0,
+      "margen_bruto_cop": 6598200.0,
+      "tiempo_promedio_min": 30.676470588235293
+    },
+    {
+      "estado_norm": "pagado",
+      "filas": 159,
+      "importe_bruto_cop": 71710800.0,
+      "margen_bruto_cop": 38022600.0,
+      "tiempo_promedio_min": 34.55345911949686
+    },
+    {
+      "estado_norm": "reversado",
+      "filas": 20,
+      "importe_bruto_cop": 9713200.0,
+      "margen_bruto_cop": 5097400.0,
+      "tiempo_promedio_min": 26.9
+    }
+  ]
+}
